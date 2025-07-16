@@ -1,0 +1,1 @@
+[プライバシーポリシー](https://az-start.com/privacy) | [特定商取引法に基づく表記](https://az-start.com/law) | 2022–2025  AZ START | Azure入門ブログ
